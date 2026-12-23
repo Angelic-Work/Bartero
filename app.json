@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "BarterO",
+    "slug": "project-bartero",
+    "scheme": "barterO",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./root_logo.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./root_logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "privacy": "public",
+    "plugins": [],
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "bundleIdentifier": "com.mayac.barterO",
+      "buildNumber": "1.0.0",
+      "supportsTablet": true,
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "dbdeeed2-0dea-49b0-a176-67adfa079fe9"
+      }
+    }
+  }
+}

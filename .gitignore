@@ -1,0 +1,56 @@
+# Secrets and environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+serviceAccount*.json
+google-services.json
+GoogleService-Info.plist
+secrets.*
+
+# Node / JavaScript / React Native / Expo
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.expo/
+.next/
+dist/
+build/
+coverage/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Java / Kotlin / Android
+*.class
+.gradle/
+**/android/app/build/
+local.properties
+.idea/
+
+# iOS / Xcode
+Pods/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+
+# Databases and local data
+*.sqlite
+*.sqlite3
+*.db
+data/
+Data/
+
+# Logs
+*.log
+logs/
+
+# Editors and OS
+.vscode/
+.DS_Store
+Thumbs.db

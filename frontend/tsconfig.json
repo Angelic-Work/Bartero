@@ -1,0 +1,23 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "paths": {
+      "@/*": ["./*"]
+    }
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    "**/*.jsx",
+    ".expo/types/**/*.ts",
+    "expo-env.d.ts",
+    "app/(tabs)/index.jsx",
+    "app/(tabs)/messages.jsx",
+    "app/(tabs)/_layout.jsx",
+    "app/_layout.jsx",
+    "app/+not-found.jsx",
+    "constants/colors.js"
+, "services/api/tradeService.js", "services/api/userService.js"  ]
+}
