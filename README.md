@@ -1,6 +1,5 @@
 # Bartero
-
-![Image](<https://github.com/user-attachments/assets/3f92ed78-5615-4c0a-9111-aa3f383ee969>)
+<img width="600" alt="bartero" src="https://github.com/user-attachments/assets/36ab4fd7-8a91-434b-94d6-7f084c836791" />
 
 A marketplace-like bartering iOS app that matches users based on each user's interest and offering preferences as well as location. 
 
@@ -58,13 +57,16 @@ Backend
 
 We will deploy the app on the Apple App Store for iOS devices and the Google Play Store for Android devices.
 
+
 ## Authors
+
 Maya Cole 
 Aya Hajjeh 
 Tahjae Jackson 
 Anastasia Johnson
 Angelic McPherson
 Kate Spillane
+<img width="400" alt="Bartero-sprint3-Spring" src="https://github.com/user-attachments/assets/03cbf9d3-3fd0-478b-8e76-574d5b8e5baa" />
 
 ## My Role
 Project Manager, and contributed to the backend: designed and implemented backend classes, structured and managed the databases, and integrated the backend with the frontend.
